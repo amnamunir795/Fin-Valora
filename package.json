@@ -9,10 +9,13 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "bcryptjs": "^3.0.2",
     "echarts": "^6.1.0",
     "echarts-for-react": "^3.0.6",
     "formidable": "^3.5.4",
+    "jose": "^6.2.13",
+    "js": "^0.1.0",
     "jsonwebtoken": "^9.0.2",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.7",
