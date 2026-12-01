@@ -171,7 +171,7 @@ finvalora/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/amnamunir795/Fin-Valora.git
+git clone <repository-url>
 cd Fin-Valora
 npm install
 ```
@@ -293,8 +293,4 @@ Please run `npm run lint` before submitting.
 
 ---
 
-## Author
-
-**FinValora** is maintained by [amnamunir795](https://github.com/amnamunir795).
-
-If this project helped or inspired you, consider giving the repository a ⭐.
+If FinValora helped or inspired you, consider giving the repository a ⭐.
