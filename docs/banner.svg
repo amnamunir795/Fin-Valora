@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="FinValora — intelligent personal finance">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#0F2F2B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <circle cx="1010" cy="90" r="260" fill="url(#glow)"/>
+  <circle cx="1120" cy="340" r="170" fill="#22D3EE" opacity="0.06"/>
+  <rect x="40" y="40" width="1120" height="320" rx="26" fill="none" stroke="#34D399" stroke-opacity="0.18"/>
+
+  <text x="92" y="185" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" fill="#F8FAFC">Fin<tspan fill="#34D399">Valora</tspan></text>
+  <text x="96" y="238" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="6" fill="#94A3B8">BUDGET  ·  TRACK  ·  UNDERSTAND</text>
+  <text x="96" y="280" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748B">Personal finance with receipt OCR and an AI money assistant.</text>
+
+  <g transform="translate(760 90)">
+    <path d="M0 150 L60 110 L120 128 L180 70 L240 86 L300 30" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="60" cy="110" r="6" fill="#34D399"/>
+    <circle cx="180" cy="70" r="6" fill="#34D399"/>
+    <circle cx="300" cy="30" r="6" fill="#22D3EE"/>
+    <g opacity="0.22" stroke="#94A3B8" stroke-width="1">
+      <line x1="0" y1="60" x2="300" y2="60"/>
+      <line x1="0" y1="110" x2="300" y2="110"/>
+      <line x1="0" y1="160" x2="300" y2="160"/>
+    </g>
+  </g>
+</svg>
